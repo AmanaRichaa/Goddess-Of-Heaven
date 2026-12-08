@@ -1,0 +1,36 @@
+# BEGIN DazedTL portable translation settings
+!/.dazedtl/
+/.dazedtl/*
+!/.dazedtl/glossary.txt
+!/.dazedtl/settings.json
+!/.dazedtl/skills/
+/.dazedtl/skills/*
+!/.dazedtl/skills/*.md
+# END DazedTL portable translation settings
+
+# RPG Maker VX Ace native game files stay out of Git until git-scope selects the
+# exact reviewed patch files; the untranslated release is backed up separately.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+
+# BEGIN DazedTL Len project work
+# Len work, guidance, translation stores and QA artifacts stay local.
+# Runtime patch files are selected separately with git-scope.
+/.dazedtl/**
+.env
+.env.*
+.api_key
+api_keys.json
+*_key.txt
+*_keys.txt
+.venv/
+venv/
+__pycache__/
+node_modules/
+saves/
+save/
+logs/
+cache/
+# END DazedTL Len project work
