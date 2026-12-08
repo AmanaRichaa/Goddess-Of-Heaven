@@ -8,29 +8,74 @@
 !/.dazedtl/skills/*.md
 # END DazedTL portable translation settings
 
-# RPG Maker VX Ace native game files stay out of Git until git-scope selects the
-# exact reviewed patch files; the untranslated release is backed up separately.
-/*
-!/.gitignore
-!/.gitattributes
-!/README.md
-
-# BEGIN DazedTL Len project work
-# Len work, guidance, translation stores and QA artifacts stay local.
-# Runtime patch files are selected separately with git-scope.
-/.dazedtl/**
-.env
-.env.*
-.api_key
-api_keys.json
-*_key.txt
-*_keys.txt
-.venv/
-venv/
-__pycache__/
-node_modules/
-saves/
-save/
-logs/
-cache/
+# RPG Maker VX Ace native game files stay out of Git until git-scope selects the
+# exact reviewed patch files; the untranslated release is backed up separately.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+
+# BEGIN DazedTL Len project work
+# Len work, guidance, translation stores and QA artifacts stay local.
+# Runtime patch files are selected separately with git-scope.
+/.dazedtl/**
+.env
+.env.*
+.api_key
+api_keys.json
+*_key.txt
+*_keys.txt
+.venv/
+venv/
+__pycache__/
+node_modules/
+saves/
+save/
+logs/
+cache/
 # END DazedTL Len project work
+
+# BEGIN DazedTL Len patch files
+# Only reviewed runtime patch files and repository metadata belong in Git.
+/*
+!/Data/
+/Data/*
+!/Graphics/
+/Graphics/*
+!/Graphics/Titles1/
+/Graphics/Titles1/*
+!/.gitattributes
+!/.gitignore
+!/Data/Actors.rvdata2
+!/Data/Armors.rvdata2
+!/Data/CommonEvents.rvdata2
+!/Data/Enemies.rvdata2
+!/Data/Items.rvdata2
+!/Data/Map001.rvdata2
+!/Data/Map002.rvdata2
+!/Data/Map004.rvdata2
+!/Data/Map005.rvdata2
+!/Data/Map006.rvdata2
+!/Data/Map007.rvdata2
+!/Data/Map008.rvdata2
+!/Data/Map009.rvdata2
+!/Data/Map010.rvdata2
+!/Data/Map011.rvdata2
+!/Data/Map012.rvdata2
+!/Data/Map013.rvdata2
+!/Data/Map014.rvdata2
+!/Data/Map015.rvdata2
+!/Data/Scripts.rvdata2
+!/Data/Skills.rvdata2
+!/Data/States.rvdata2
+!/Data/System.rvdata2
+!/Data/Troops.rvdata2
+!/Data/Weapons.rvdata2
+!/Game.ini
+!/Graphics/Titles1/taitol.jpg
+!/Graphics/Titles1/taitoru2\ 1.jpg
+!/Install\ English\ Patch.bat
+!/README.md
+!/english-patch-files.txt
+!/install-english-patch.ps1
+# END DazedTL Len patch files

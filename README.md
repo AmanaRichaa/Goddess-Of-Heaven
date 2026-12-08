@@ -1,3 +1,20 @@
+# Goddess of Heaven (天界の女神) v1.3 - English patch
+
+RPG Maker VX Ace. The game ships its files inside `Game.rgss3a`, which the engine
+reads before any loose file, so the patch needs one extra step:
+
+1. Copy the patch files into the game folder (next to `Game.exe`) and replace all.
+2. Run **`Install English Patch.bat`** once. It unpacks `Game.rgss3a` (keeping the
+   English files), renames the archive to `Game.rgss3a.original` and checks every
+   patch file against `english-patch-files.txt`. Loose files it had to replace are
+   kept in `_jp_backup\`.
+3. Start `Game.exe`.
+
+To go back to Japanese, run `powershell -ExecutionPolicy Bypass -File install-english-patch.ps1 -Uninstall`.
+Saves made with the Japanese version load fine; the current map is reloaded in
+English on load (the patch bumps the data version). Volume settings stored in
+`Game.ini` are reset once, because the patch replaces `Game.ini` (window title).
+
 # Apply Patch
 1. Click Code
 2. Click Download ZIP
